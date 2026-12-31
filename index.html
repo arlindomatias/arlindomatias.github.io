@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Arlindo César Matias Pereira Filho</title>
+  <title>Arlindo César Matias Pereira</title>
   <meta name="description" content="Postdoctoral researcher in neuropsychopharmacology and bioinformatics at FCFRP-USP, studying chemotherapy-induced cognitive impairment (chemobrain).">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -89,9 +89,6 @@
     .projects h3 a:hover { border-color: var(--up); }
     .projects p { margin: 0 0 0.4rem; }
     .tools { font-size: 0.88rem; color: var(--slate); margin: 0; }
-    .reports { font-size: 0.88rem; margin: 0.2rem 0 0; }
-    h3.group { font-size: 0.85rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: var(--slate); margin: 0 0 1rem; }
-    .projects + h3.group { margin-top: 2.5rem; }
     .status { font-family: "Bricolage Grotesque", sans-serif; font-size: 0.85rem; font-weight: 400; color: var(--slate); margin-left: 0.4rem; }
 
     /* Education timeline (a real sequence) */
@@ -138,7 +135,7 @@
 
     <header class="hero">
       <div>
-        <h1>Arlindo César Matias Pereira Filho</h1>
+        <h1>Arlindo César Matias Pereira</h1>
         <p class="lede">I study how chemotherapy changes the brain, from behaviour in the lab to gene expression data on the screen.</p>
         <p class="where">Postdoctoral researcher, Laboratory of Neuropsychopharmacology<br>School of Pharmaceutical Sciences of Ribeirão Preto, University of São Paulo</p>
       </div>
@@ -156,7 +153,6 @@
           <h2>About</h2>
           <div class="body">
             <p>I am a pharmacologist working across the wet lab, computational analysis and clinical research. My main question is why many patients develop memory and attention problems during and after cancer treatment, a condition known as chemotherapy-related cognitive impairment, or chemobrain.</p>
-            <p>My postdoctoral project at FCFRP-USP, supervised by Prof. Sabrina F. de Sousa Lisboa, uses omics analyses to map the molecular changes behind chemobrain. It is part of an international collaboration with Aarhus University, Denmark.</p>
           </div>
         </div>
       </section>
@@ -167,7 +163,7 @@
           <div class="body">
             <p><strong>Chemobrain mechanisms.</strong> Transcriptomic and other omics analyses of brain tissue after chemotherapy, aiming to identify pathways that link treatment to cognitive decline.</p>
             <p><strong>Cannabinoids and cognition.</strong> My PhD tested cannabidiol (CBD) as a way to prevent cognitive deficits caused by chemotherapy in animal models.</p>
-            <p><strong>Computational pharmacology.</strong> Reproducible Snakemake pipelines for bulk, single-cell and spatial transcriptomics, proteomics, microbiome, variant calling and phylogenetics, each ending in a published HTML report; machine learning for gene expression and behavioural analysis.</p>
+            <p><strong>Computational pharmacology.</strong> Reproducible pipelines for RNA-seq, genomics and phylogenetics, molecular docking, and machine learning for behavioural analysis.</p>
           </div>
         </div>
       </section>
@@ -175,78 +171,28 @@
       <section id="projects">
         <div class="cols">
           <h2>Projects</h2>
-          <div class="body">
-            <h3 class="group">Chemotherapy and the brain: multi-omics</h3>
-            <ul class="projects">
-              <li>
-                <h3><a href="https://github.com/arlindomatias/omics-analyses/tree/main/bulk-rna-seq">Bulk RNA-seq</a></h3>
-                <p>Six public rodent datasets on chemotherapy and the brain, from raw SRA reads to differential expression, pathway enrichment and protein interaction networks, combined in a cross-species meta-analysis.</p>
-                <p class="tools">Snakemake, R, Salmon, DESeq2, limma, clusterProfiler, STRINGdb</p>
-                <p class="reports">Reports: <a href="https://arlindomatias.github.io/omics-analyses/bulk-rna-seq/raw_reads_processing/reports/report.html">raw reads</a>, <a href="https://arlindomatias.github.io/omics-analyses/bulk-rna-seq/bulk_rna_seq_tximport/reports/report.html">GSE295281</a>, <a href="https://arlindomatias.github.io/omics-analyses/bulk-rna-seq/analysis_from_geo_data/GSE178812/reports/report.html">GSE178812</a>, <a href="https://arlindomatias.github.io/omics-analyses/bulk-rna-seq/analysis_from_geo_data/GSE236404/reports/report.html">GSE236404</a>, <a href="https://arlindomatias.github.io/omics-analyses/bulk-rna-seq/analysis_from_geo_data/GSE267844/reports/report.html">GSE267844</a>, <a href="https://arlindomatias.github.io/omics-analyses/bulk-rna-seq/analysis_from_geo_data/GSE325554/reports/report.html">GSE325554</a>, <a href="https://arlindomatias.github.io/omics-analyses/bulk-rna-seq/analysis_from_geo_data/GSE216146/reports/report.html">GSE216146</a>, <a href="https://arlindomatias.github.io/omics-analyses/bulk-rna-seq/meta_analysis/reports/report.html">meta-analysis</a></p>
-              </li>
-              <li>
-                <h3><a href="https://github.com/arlindomatias/omics-analyses/tree/main/single-cell-rna-seq">Single-cell RNA-seq</a></h3>
-                <p>Cisplatin vs control mouse brain: cell-type annotation, composition, pseudobulk differential expression, senescence scores, cell–cell communication and RNA velocity of oligodendrocyte maturation.</p>
-                <p class="tools">Python, Scanpy, CellTypist, LIANA+, scVelo</p>
-              </li>
-              <li>
-                <h3><a href="https://github.com/arlindomatias/omics-analyses/tree/main/spatial-transcriptomics">Spatial transcriptomics</a></h3>
-                <p>10x Visium sections of the paclitaxel-treated mouse brain: anatomical domains, spatially variable genes, cell-type and senescence maps, niches and hotspots.</p>
-                <p class="tools">Snakemake, Python, Scanpy, Squidpy</p>
-                <p class="reports">Reports: <a href="https://arlindomatias.github.io/omics-analyses/spatial-transcriptomics/GSE325554/reports/report.html">GSE325554</a></p>
-              </li>
-              <li>
-                <h3><a href="https://github.com/arlindomatias/omics-analyses/tree/main/proteomics">Proteomics</a></h3>
-                <p>Independent re-analysis of the mouse hippocampal proteome after AC-T chemotherapy (McElroy et al. 2020), from published iBAQ intensities to differential abundance and enrichment.</p>
-                <p class="tools">Snakemake, R, limma</p>
-                <p class="reports">Reports: <a href="https://arlindomatias.github.io/omics-analyses/proteomics/reports/report.html">hippocampal proteome</a></p>
-              </li>
-              <li>
-                <h3><a href="https://github.com/arlindomatias/omics-analyses/tree/main/microarray">Microarray</a></h3>
-                <p>Peripheral blood leukocytes of mice after cyclophosphamide, analysed from two-colour arrays.</p>
-                <p class="tools">Snakemake, R, limma</p>
-                <p class="reports">Reports: <a href="https://arlindomatias.github.io/omics-analyses/microarray/GSE27422/reports/report.html">GSE27422</a></p>
-              </li>
-              <li>
-                <h3><a href="https://github.com/arlindomatias/omics-analyses/tree/main/micro-rna-seq">Plasma microRNA</a></h3>
-                <p>Circulating miRNAs in colorectal cancer patients on FOLFOX, related to chemotherapy-induced neuropathy.</p>
-                <p class="tools">Snakemake, R, edgeR</p>
-                <p class="reports">Reports: <a href="https://arlindomatias.github.io/omics-analyses/micro-rna-seq/GSE260661/reports/report.html">GSE260661</a></p>
-              </li>
-              <li>
-                <h3><a href="https://github.com/arlindomatias/microbiome">Gut microbiome</a></h3>
-                <p>16S rRNA amplicon analyses of paclitaxel-treated rats and of breast cancer patients with paclitaxel-induced neuropathy.</p>
-                <p class="tools">Snakemake, R, DADA2, phyloseq, ANCOM-BC2</p>
-                <p class="reports">Reports: <a href="https://arlindomatias.github.io/microbiome/ptx_rats_emtab13426/reports/report.html">rats</a>, <a href="https://arlindomatias.github.io/microbiome/ptx_patients_emtab13423/reports/report.html">patients</a></p>
-              </li>
-            </ul>
-            <h3 class="group">Methods and other analyses</h3>
-            <ul class="projects">
-              <li>
-                <h3><a href="https://github.com/arlindomatias/giab-variant-pipeline">Germline variant calling</a></h3>
-                <p>From FASTQ to VCF on the Genome in a Bottle HG002 sample, comparing bcftools, GATK and DeepVariant against the truth set.</p>
-                <p class="tools">Snakemake, BWA, GATK, DeepVariant, rtg vcfeval</p>
-                <p class="reports">Reports: <a href="https://arlindomatias.github.io/giab-variant-pipeline/reports/report.html">HG002</a></p>
-              </li>
-              <li>
-                <h3><a href="https://github.com/arlindomatias/machine-learning">Machine learning</a></h3>
-                <p>Tumour vs normal classification of TCGA breast cancer RNA-seq with twelve models, plus clustering and pathway enrichment.</p>
-                <p class="tools">Snakemake, R, glmnet, randomForest, xgboost, e1071, pamr</p>
-                <p class="reports">Reports: <a href="https://arlindomatias.github.io/machine-learning/brca_tumor_normal_classification/reports/report.html">TCGA-BRCA</a></p>
-              </li>
-              <li>
-                <h3><a href="https://github.com/arlindomatias/phylogenetic-analysis">Phylogenetics</a></h3>
-                <p>Core-gene phylogeny of 138 herpesvirus genomes, tested against the ICTV taxonomy, with a focus on viruses linked to cognitive decline.</p>
-                <p class="tools">Snakemake, NCBI Virus, multiple sequence alignment</p>
-                <p class="reports">Reports: <a href="https://arlindomatias.github.io/phylogenetic-analysis/herpesviridae/reports/report.html">herpesviridae</a></p>
-              </li>
-              <li>
-                <h3>Seizure quantification in zebrafish <span class="status">in progress</span></h3>
-                <p>Markerless pose estimation to quantify seizure behaviour in adult zebrafish, validated against manual scoring.</p>
-                <p class="tools">DeepLabCut, Python, PyTorch</p>
-              </li>
-            </ul>
-          </div>
+          <ul class="projects body">
+            <li>
+              <h3><a href="https://github.com/arlindomatias/bulk-rna-seq">bulk-rna-seq</a></h3>
+              <p>End-to-end bulk RNA-seq analysis of a public mouse chemotherapy dataset (GSE178812): differential expression, protein interaction networks and pathway enrichment, run as a single Make pipeline.</p>
+              <p class="tools">R, DESeq2, STRINGdb, clusterProfiler, GNU Make</p>
+            </li>
+            <li>
+              <h3><a href="https://github.com/arlindomatias/phylo-16s-pilot">phylo-16s-pilot</a></h3>
+              <p>Phylogenetic trees built from public bacterial 16S barcoding sequences downloaded from NCBI GenBank.</p>
+              <p class="tools">Snakemake, NCBI Entrez, multiple sequence alignment</p>
+            </li>
+            <li>
+              <h3><a href="https://github.com/arlindomatias/projects">Variant calling pipeline</a></h3>
+              <p>From raw reads (FASTQ) to variants (VCF), tested on the Genome in a Bottle HG002 sample, chromosome 20.</p>
+              <p class="tools">Snakemake, Bash, conda</p>
+            </li>
+            <li>
+              <h3>Seizure quantification in zebrafish <span class="status">in progress</span></h3>
+              <p>Markerless pose estimation to quantify seizure behaviour in adult zebrafish, validated against manual scoring.</p>
+              <p class="tools">DeepLabCut, Python, PyTorch</p>
+            </li>
+          </ul>
         </div>
       </section>
 
@@ -338,7 +284,5 @@
       });
     })();
   </script>
-  <script data-goatcounter="https://arlindomatias.goatcounter.com/count"
-          async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
